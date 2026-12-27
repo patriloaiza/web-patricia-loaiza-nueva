@@ -1,8 +1,8 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://patriloaiza.github.io",
-  base: "/web-patricia-loaiza-nueva",
+  site: "https://preview.soypatricialoaiza.com",
+  base: "/crea-valor-prueba",
   output: "static",
   trailingSlash: "always"
 });
