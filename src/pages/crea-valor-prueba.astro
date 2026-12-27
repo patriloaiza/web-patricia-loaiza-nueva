@@ -283,56 +283,37 @@ if (cvx && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 
 </style>
 
-/* Correcciones visuales a partir de la captura de revisión */
-.cvx .s-prob .sym h3,
-.cvx .s-prob .sym h3 *,
-.cvx .s-prob .head h2,
-.cvx .s-prob .head h2 .g-dark {color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important}
-.cvx .s-prob .sym h3{font-size:clamp(1.2rem,1.55vw,1.65rem);line-height:1.16;letter-spacing:-.035em}
+/* Ajustes finales de legibilidad y proporciones */
+.cvx .s-prob .sym h3{color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important;font-size:clamp(1.2rem,1.55vw,1.65rem);line-height:1.16}
+.cvx .s-prob .head h2{color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important}
+.cvx .s-prob .head h2 .g-dark{color:#E40714!important;-webkit-text-fill-color:#E40714!important}
 .cvx .s-prob .sym{background:#202020;border-color:#454545}
 .cvx .s-prob .sym-dark{background:#E40714}
 .cvx .s-prob .head{align-items:center}
 .cvx .s-prob .head .lead{max-width:420px;color:#c8c8c8}
-.cvx .s-state .state-head h2,
-.cvx .s-state .state-head h2 *,
-.cvx .s-state .state-head .g-dark{color:#141414!important;-webkit-text-fill-color:#E40714!important;background:none!important}
+.cvx .s-state .state-head h2{color:#141414!important;-webkit-text-fill-color:#141414!important}
+.cvx .s-state .state-head h2 em{color:#E40714!important;-webkit-text-fill-color:#E40714!important}
 .cvx .s-state .state-head>p:not(.eyebrow){color:#666}
 .cvx .s-state .state-grid h3{color:#141414!important}
-.cvx .s-rol .left .h2,.cvx .s-rol .left .h2 *,
-.cvx .s-pos .pos-copy h2,.cvx .s-pos .pos-copy h2 *,
-.cvx .s-off .off-copy h2,.cvx .s-off .off-copy h2 *,
-.cvx .s-val .val-copy h2,.cvx .s-val .val-copy h2 *{color:#141414}
-.cvx .s-rol .left .h2 em,.cvx .s-pos .pos-copy h2 em,
-.cvx .s-off .off-copy h2 em,.cvx .s-val .val-copy h2 em{color:#E40714!important;-webkit-text-fill-color:#E40714!important}
-.cvx .s-trans .trans-heading h2,.cvx .s-ruta .ruta-heading h2,
-.cvx .s-dep .dep-head h2,.cvx .s-fin .fin-content h2{color:#fff}
-.cvx .s-trans .trans-heading h2 em,.cvx .s-ruta .ruta-heading h2 em,
-.cvx .s-dep .dep-head h2 em,.cvx .s-fin .fin-content h2 em{color:#E40714!important;-webkit-text-fill-color:#E40714!important}
-.cvx .hero{padding-bottom:0}
 .cvx .hero .wrap{min-height:590px;padding-top:28px;padding-bottom:42px}
 .cvx .hero-visual{height:540px}
 .cvx .s-prob .wrap{padding-top:76px;padding-bottom:88px}
 .cvx .s-rol{padding-top:88px;padding-bottom:88px}
-.cvx .s-viny,.cvx .s-trans,.cvx .s-state,.cvx .s-fit,.cvx .s-ruta,
-.cvx .s-pos,.cvx .s-tend,.cvx .s-dep,.cvx .s-val,.cvx .s-off,.cvx .s-faq{padding-top:82px;padding-bottom:82px}
+.cvx .s-viny,.cvx .s-trans,.cvx .s-state,.cvx .s-fit,.cvx .s-ruta,.cvx .s-pos,.cvx .s-tend,.cvx .s-dep,.cvx .s-val,.cvx .s-off,.cvx .s-faq{padding-top:82px;padding-bottom:82px}
 .cvx .s-hit{min-height:320px;padding-top:58px;padding-bottom:58px}
 .cvx .s-fin{min-height:440px;padding-top:72px;padding-bottom:72px}
 .cvx .s-fin>img{max-height:100%;top:0;height:100%}
 .cvx .faq-list summary{color:#171717}
 .cvx .faq-list details[open] summary{color:#E40714}
-@media(max-width:900px){
- .cvx .hero .wrap{min-height:540px}
- .cvx .hero-visual{height:450px}
- .cvx .s-prob .head{grid-template-columns:1fr 1fr}
-}
+@media(max-width:900px){.cvx .hero .wrap{min-height:540px}.cvx .hero-visual{height:450px}}
 @media(max-width:650px){
- .cvx .hero .wrap{min-height:0;padding-top:12px;padding-bottom:28px}
- .cvx .hero-visual{height:320px}
- .cvx .s-prob .head{grid-template-columns:1fr;gap:12px}
- .cvx .s-prob .sym h3{font-size:1.12rem;line-height:1.18}
- .cvx .s-prob .sym{min-height:205px}
- .cvx .s-prob .wrap{padding-top:58px;padding-bottom:64px}
- .cvx .s-rol,.cvx .s-viny,.cvx .s-trans,.cvx .s-state,.cvx .s-fit,.cvx .s-ruta,.cvx .s-pos,.cvx .s-tend,.cvx .s-dep,.cvx .s-val,.cvx .s-off,.cvx .s-faq{padding-top:62px;padding-bottom:62px}
- .cvx .s-hit{padding-top:55px;padding-bottom:55px}
- .cvx .s-fin{min-height:400px;padding-top:60px;padding-bottom:60px}
+.cvx .hero .wrap{min-height:0;padding-top:12px;padding-bottom:28px}
+.cvx .hero-visual{height:320px}
+.cvx .s-prob .wrap{padding-top:58px;padding-bottom:64px}
+.cvx .s-prob .head{grid-template-columns:1fr;gap:12px}
+.cvx .s-prob .sym h3{font-size:1.12rem;line-height:1.18}
+.cvx .s-prob .sym{min-height:205px}
+.cvx .s-rol,.cvx .s-viny,.cvx .s-trans,.cvx .s-state,.cvx .s-fit,.cvx .s-ruta,.cvx .s-pos,.cvx .s-tend,.cvx .s-dep,.cvx .s-val,.cvx .s-off,.cvx .s-faq{padding-top:62px;padding-bottom:62px}
+.cvx .s-hit{padding-top:55px;padding-bottom:55px}
+.cvx .s-fin{min-height:400px;padding-top:60px;padding-bottom:60px}
 }
