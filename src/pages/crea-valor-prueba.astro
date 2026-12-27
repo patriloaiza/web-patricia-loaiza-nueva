@@ -1,0 +1,231 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const app = 'https://app.soypatricialoaiza.com/';
+const media = 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/';
+const problems = [
+ ['01','Tu experiencia no se traduce en una oferta clara','Sabes hacer tu trabajo, pero explicar qué vendes, a quién ayudas y por qué elegirte no siempre es sencillo.'],
+ ['02','Tu propuesta de valor se queda corta','Tu recorrido tiene valor, pero no está organizado en una oferta que lo comunique con claridad.'],
+ ['03','Tu marketing funciona por acciones sueltas','Publicas, respondes y pruebas, sin que todas las acciones sigan una misma dirección.'],
+ ['04','Cada decisión parece empezar de cero','Te falta un criterio estratégico para priorizar y evaluar oportunidades.'],
+ ['05','Tu negocio depende demasiado de ti','Sin estructura, cada tarea, decisión y seguimiento vuelve a tus manos.']
+];
+const capabilities = [
+ ['01','Estrategia','Comprende el modelo de negocio y define prioridades.'],
+ ['02','Propuesta de valor','Aclara a quién ayudas y qué hace diferente tu trabajo.'],
+ ['03','Oferta','Organiza servicios, productos, alcances y portafolio.'],
+ ['04','Marketing','Conecta posicionamiento, contenidos y demanda.'],
+ ['05','Dirección','Define decisiones y una hoja de ruta para avanzar.']
+];
+const route = [
+ ['01','Diagnóstico','Comprendemos tu situación, tu oferta, tu mercado y el momento del negocio.'],
+ ['02','Investigación','Contrastamos información, identificamos brechas y oportunidades prioritarias.'],
+ ['03','Estrategia','Construimos contigo la propuesta de valor, la oferta y las decisiones clave.'],
+ ['04','Activos de IA','Preparamos recursos de apoyo alineados con las necesidades identificadas.'],
+ ['05','Cierre y ruta','Consolidamos entregables, prioridades y próximos pasos.']
+];
+const outcomes = [
+ ['Una lectura estratégica','Diagnóstico de situación, brechas y oportunidades.'],
+ ['Una propuesta de valor','Definición de público, necesidad atendida y diferenciación.'],
+ ['Una oferta organizada','Servicios y productos con estructura y alcances claros.'],
+ ['Dirección de marketing','Criterios para conectar posicionamiento, contenidos y demanda.'],
+ ['Una hoja de ruta','Decisiones y acciones priorizadas para tu siguiente etapa.']
+];
+---
+<BaseLayout title="CREA VALOR | Patricia Loaiza Consultora" description="Consultoría estratégica para organizar tu propuesta de valor, tu oferta y la dirección de tu negocio.">
+<main class="cvx"><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet"/><link rel="stylesheet" href="/crea-valor-prueba/reference/viny-original.css"/>
+<section class="hero">
+ <div class="wrap">
+  <div class="hero-copy">
+   <div class="logo" role="img" aria-label="Patricia Loaiza Consultora"><span class="f">Patricia</span><span class="ln"></span><span class="e">Loaiza</span><span class="d">Consultora</span></div>
+   <div class="hero-txt">
+    <p class="eyebrow"><i></i> CONSULTORÍA ESTRATÉGICA DE NEGOCIO</p>
+    <h1>Tu experiencia merece una estrategia <span class="g-dark">que le dé dirección.</span></h1>
+    <p class="lead">Organiza tu propuesta de valor, estructura tu oferta y toma decisiones para construir un negocio coherente con lo que sabes hacer.</p>
+    <p class="quote-s">Para terapeutas, coaches, consultores y profesionales del conocimiento.<br><b>Consultoría 1:1 · Lo hacemos juntos.</b></p>
+   </div>
+   <a class="cta" href={app}><span class="tx">DESCUBRE QUÉ NECESITA <span class="nw">TU NEGOCIO</span></span><span class="ar">↗</span></a>
+  </div>
+  <div class="hero-visual">
+   <div class="hv-card"></div><div class="hv-glow"></div>
+   <img class="hv-photo" src={media+'01-visual-encabezado-ajedrez.png'} alt="Piezas de ajedrez como metáfora de estrategia" fetchpriority="high"/>
+   <div class="hv-mocks"><strong>CREA<br/><em>VALOR</em></strong><small>PILAR 01 / 05</small></div>
+   <div class="stat">CLARIDAD<br/>ANTES QUE<br/>MÁS ACCIONES.</div>
+  </div>
+ </div>
+ <div class="hero-bottom"><span>UNA VISIÓN INTEGRAL DE TU NEGOCIO</span><span>DESLIZA PARA EXPLORAR ↓</span></div>
+</section>
+
+<section class="s-prob">
+ <div class="ticker" aria-hidden="true"><div class="track"><span>CREA VALOR ✳ ESTRATEGIA ✳ PROPUESTA DE VALOR ✳ DIRECCIÓN ✳ </span></div></div>
+ <div class="wrap">
+  <div class="head">
+   <h2 class="h2">Ya sabes hacer tu trabajo. <span class="g-dark">Ahora necesitas ordenar el negocio.</span></h2>
+   <p class="lead">Ser excelente en tu profesión no significa que tu modelo de negocio, tu oferta y tu marketing estén conectados. Ahí es donde empieza el trabajo estratégico.</p>
+  </div>
+  <div class="sym-grid">
+   {problems.map(([n,t,d],i)=><article class={'sym r'+(i+1)}><span class="n">{n} / 05</span><h3>{t}</h3><p>{d}</p><span class="chip">✳ Punto de partida</span></article>)}
+   <div class="sym-dark"><h3>El siguiente paso no es hacer más.</h3><p>Es comprender cómo se conectan las piezas de tu negocio.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="s-rol">
+ <div class="wrap"><div class="grid">
+  <div class="left">
+   <h2 class="h2">No se trata de sumar tareas. <span class="g-dark">Se trata de dirigir con criterio.</span></h2>
+   <p class="lead">Una estrategia te permite comprender qué ofrecer, a quién, cómo comunicarlo y qué construir primero. Pasas de reaccionar a tomar decisiones con intención.</p>
+   <div class="nota"><div class="pic"><img src={media+'01-crea-valor.png'} alt="Recurso visual de CREA VALOR" loading="lazy"/></div><div class="txt"><p>Primero comprendemos el negocio.</p><p>Después definimos qué necesita y en qué orden.</p></div></div>
+  </div>
+  <ol class="steps">
+   <li class="step"><span class="num">01</span><div class="c"><small>Diagnóstico</small><h3>Comprender la situación, la oferta y el mercado.</h3></div></li>
+   <li class="step i1"><span class="num">02</span><div class="c"><small>Propuesta de valor</small><h3>Aclarar a quién ayudas y qué hace diferente tu trabajo.</h3></div></li>
+   <li class="step i2"><span class="num">03</span><div class="c"><small>Oferta</small><h3>Organizar servicios, productos, alcances y portafolio.</h3></div></li>
+   <li class="step i1"><span class="num">04</span><div class="c"><small>Marketing</small><h3>Conectar posicionamiento, contenidos y demanda.</h3></div></li>
+   <li class="step dark"><span class="num">05</span><div class="c"><small>Dirección</small><h3>Definir decisiones y una hoja de ruta para avanzar.</h3></div></li>
+  </ol>
+ </div></div>
+</section>
+
+<section class="s-viny">
+ <div class="viny-intro"><p class="eyebrow"><i></i> QUIÉN TE ACOMPAÑA</p><h2>Estrategia de negocio con una mirada que integra <em>marketing y operación.</em></h2></div>
+ <div class="viny-profile"><div class="viny-photo"><img src="/images/patricia-loaiza.webp" alt="Patricia Loaiza, consultora" loading="lazy"/><span>PATRICIA LOAIZA</span></div><div class="viny-bio"><p class="overline">CONSULTORA DE MARKETING Y NEGOCIOS</p><h3>Patricia<br/><em>Loaiza.</em></h3><p>Desde 2017 acompaño a profesionales y negocios a organizar su marketing, estructurar sus ofertas y tomar decisiones con mayor claridad.</p><p>Integro estrategia de negocio, propuesta de valor, marketing, contenidos y ecosistemas digitales. Primero comprendo el contexto; después definimos qué necesita realmente el negocio.</p><div class="viny-stats"><div><b>+9</b><small>AÑOS DE EXPERIENCIA INDEPENDIENTE</small></div><div><b>5</b><small>PILARES DE CREA Y MONETIZA</small></div><div><b>1:1</b><small>TRABAJO COLABORATIVO</small></div></div></div></div>
+</section>
+
+<section class="s-trans">
+ <div class="trans-heading"><p class="eyebrow light"><i></i> LA TRANSFORMACIÓN</p><h2>De profesional reactivo a <em>negocio con dirección.</em></h2><p>El trabajo estratégico conecta las decisiones que hoy están dispersas.</p></div>
+ <div class="trans-grid"><article><span>ANTES</span><h3>Proveedor de servicios sin estructura</h3><ul><li>Explicas tus servicios de muchas maneras.</li><li>Preparas cada propuesta desde cero.</li><li>Publicas sin una línea estratégica.</li><li>Priorizas según la urgencia.</li><li>Te cuesta ver el siguiente paso.</li></ul></article><div class="trans-arrow">→</div><article class="trans-after"><span>DESPUÉS</span><h3>Profesional que dirige su negocio</h3><ul><li>Comunicas una propuesta comprensible.</li><li>Organizas una oferta con alcances claros.</li><li>Conectas marketing y objetivos.</li><li>Decides con prioridades.</li><li>Avanzas con una hoja de ruta.</li></ul></article></div>
+ <p class="fineprint">La consultoría aporta claridad y estructura. La ejecución y los resultados también dependen de las decisiones y acciones que lleves a la práctica.</p>
+</section>
+
+<section class="s-state">
+ <div class="state-head"><p class="eyebrow"><i></i> LO QUE VAMOS A ESTRUCTURAR</p><h2>Cinco capacidades conectadas. <em>Una visión integral.</em></h2><p>En CREA VALOR trabajamos los fundamentos que permiten que tu experiencia se convierta en una propuesta clara y un negocio con dirección.</p></div>
+ <div class="state-grid">{capabilities.map(([n,t,d])=><article><span>{n}</span><div class="state-symbol">{n==='01'?'◈':n==='02'?'✳':n==='03'?'◇':n==='04'?'⌁':'◎'}</div><h3>{t}</h3><p>{d}</p></article>)}</div>
+</section>
+
+<section class="s-fit">
+ <div class="fit-title"><p class="eyebrow"><i></i> ¿ES PARA TI?</p><h2>Un proceso para profesionales que quieren <em>tomar las riendas.</em></h2></div>
+ <div class="fit-grid"><article><h3><b>✓</b> CREA VALOR es para ti si…</h3><ul><li>Tienes experiencia o una práctica profesional en marcha.</li><li>Quieres ordenar y diferenciar tu propuesta de valor.</li><li>Necesitas estructurar tus servicios o productos.</li><li>Quieres conectar tu marketing con una estrategia de negocio.</li><li>Estás dispuesto a participar, decidir y ejecutar.</li></ul></article><article class="fit-no"><h3><b>×</b> No es para ti si…</h3><ul><li>Buscas que alguien implemente todo por ti dentro de esta consultoría.</li><li>Esperas resultados garantizados de ventas o ingresos.</li><li>No quieres involucrarte en las decisiones.</li><li>Buscas un curso grabado o una fórmula rápida.</li></ul></article></div>
+</section>
+
+<section class="s-ruta">
+ <div class="ruta-heading"><p class="eyebrow light"><i></i> METODOLOGÍA CREA Y MONETIZA®</p><h2>Una ruta para pasar del diagnóstico <em>a decisiones concretas.</em></h2><p>No empezamos recomendando herramientas. Primero entendemos el negocio y trabajamos en el orden que tiene sentido para tu situación.</p></div>
+ <div class="ruta-list">{route.map(([n,t,d])=><article><span>{n}</span><div><small>ETAPA {n}</small><h3>{t}</h3></div><p>{d}</p><b>↗</b></article>)}</div>
+</section>
+
+<section class="s-pos">
+ <div class="pos-copy"><p class="eyebrow"><i></i> EL RESULTADO ESTRATÉGICO</p><h2>El mayor cambio no es una herramienta. Es la claridad con la que <em>diriges tu negocio.</em></h2><p>Una oferta clara, prioridades definidas y criterios para decidir cambian la manera en que organizas tu actividad profesional.</p><p>No buscamos añadir complejidad. Buscamos que cada parte cumpla una función y responda a una dirección común.</p></div>
+ <div class="pos-art"><img src={media+'01-crea-valor.png'} alt="Símbolo CREA VALOR" loading="lazy"/><div class="pos-tag">CLARIDAD<br/>· ESTRUCTURA<br/>· DIRECCIÓN</div></div>
+</section>
+
+<section class="s-tend">
+ <div class="tend-head"><p class="eyebrow"><i></i> LO QUE VAS A CONSTRUIR</p><h2>¿Qué tendrás al terminar el proceso?</h2><p>Los entregables se ajustan al diagnóstico y al alcance acordado contigo.</p></div>
+ <div class="tend-list">{outcomes.map(([t,d],i)=><article><span>0{i+1}</span><div><h3>{t}</h3><p>{d}</p></div><b>↗</b></article>)}</div>
+</section>
+
+<section class="s-dep">
+ <div class="dep-head"><p class="eyebrow light"><i></i> UNA CONSULTORÍA COLABORATIVA</p><h2>Lo hacemos juntos.<br/><em>La estrategia se construye contigo.</em></h2><p>Mi responsabilidad es orientar y estructurar el trabajo. La tuya es participar, decidir y llevar las acciones a la práctica.</p></div>
+ <div class="dep-roles"><article><small>MI PAPEL</small><h3>Consultora</h3><p>Analizo, facilito el diagnóstico, oriento decisiones estratégicas y preparo los materiales acordados.</p></article><article><small>TU PAPEL</small><h3>Protagonista del negocio</h3><p>Compartes el contexto, participas en las sesiones, validas las propuestas y ejecutas las acciones acordadas.</p></article></div>
+ <p class="dep-note">Si necesitas implementación técnica de tu ecosistema digital, esa solución corresponde al Pilar 5: Ecosistema Digital Llave en Mano.</p>
+</section>
+
+<section class="s-val">
+ <div class="val-visual"><img src={media+'01-visual-encabezado-ajedrez.png'} alt="Piezas de ajedrez en composición estratégica" loading="lazy"/><div class="val-sticker">CREA<br/><em>VALOR</em><small>PILAR 01</small></div></div>
+ <div class="val-copy"><p class="eyebrow"><i></i> TU SIGUIENTE PASO</p><h2>Primero entendemos tu negocio. <em>Después definimos el trabajo adecuado.</em></h2><p>CREA VALOR forma parte de los cinco pilares de CREA Y MONETIZA. El prediagnóstico identifica qué área necesita atención prioritaria. No tienes que adivinar qué servicio contratar.</p><a class="cta" href={app}>HACER EL PREDIAGNÓSTICO <b>↗</b></a></div>
+</section>
+
+<section class="s-hit">
+ <div class="hit-copy"><p class="eyebrow light"><i></i> PREDIAGNÓSTICO CREA Y MONETIZA</p><h2>No tienes que decidir sola qué necesita tu negocio.</h2><p>Responde el prediagnóstico y recibe una orientación inicial sobre el pilar que puede ayudarte a avanzar.</p><a class="cta cta-white" href={app}>INICIAR PREDIAGNÓSTICO <b>↗</b></a></div><div class="hit-number">01<span>/05</span></div>
+</section>
+
+<section class="s-off" id="oferta">
+ <div class="off-copy"><p class="eyebrow"><i></i> ALCANCE Y MODALIDAD</p><h2>Una estrategia diseñada desde <em>tu realidad.</em></h2><p>La duración, inversión y alcance se determinan después de conocer el diagnóstico y las necesidades concretas del negocio.</p><div class="off-includes"><span>✓ Consultoría estratégica 1:1</span><span>✓ Trabajo colaborativo</span><span>✓ Entregables acordados</span><span>✓ Hoja de ruta priorizada</span></div><a class="cta" href={app}>SOLICITAR MI ORIENTACIÓN <b>↗</b></a></div>
+ <div class="off-card"><small>CREA Y MONETIZA® / PILAR 01</small><h3>CREA<br/><em>VALOR</em></h3><p>Consultoría estratégica de negocio</p><div class="off-rule"></div><b>LO HACEMOS JUNTOS</b><span>Claridad · Estructura · Dirección</span></div>
+</section>
+
+<section class="s-faq">
+ <div class="faq-head"><p class="eyebrow"><i></i> PREGUNTAS FRECUENTES</p><h2>Resolvamos tus dudas <em>antes de empezar.</em></h2><p>Queremos que tengas claro qué incluye este proceso y qué puedes esperar de él.</p></div>
+ <div class="faq-list">
+ <details><summary>¿Tengo que tener un negocio funcionando?</summary><p>Es ideal si ya tienes una práctica profesional, servicios, clientes o experiencia que quieras organizar. Si estás en una etapa inicial, el prediagnóstico nos ayuda a entender tu punto de partida.</p></details>
+ <details><summary>¿Es un curso o una mentoría grupal?</summary><p>No. CREA VALOR es una consultoría estratégica colaborativa 1:1, enfocada en la realidad y las decisiones de tu negocio.</p></details>
+ <details><summary>¿Patricia hace la implementación por mí?</summary><p>En CREA VALOR construimos juntos la estrategia y los materiales acordados. La ejecución queda a tu cargo. La implementación técnica completa se ofrece por separado en el Pilar 5.</p></details>
+ <details><summary>¿Cuánto dura y cuánto cuesta?</summary><p>El alcance, la duración y la inversión se determinan según el diagnóstico y el trabajo que realmente necesite tu negocio.</p></details>
+ <details><summary>¿Me garantiza más clientes o ventas?</summary><p>No. La consultoría trabaja la estructura, la oferta y las decisiones estratégicas; no promete ingresos, ventas, seguidores ni resultados específicos.</p></details>
+ <details><summary>¿Cómo sé si este es el pilar que necesito?</summary><p>Haz el prediagnóstico oficial. El resultado te orientará hacia el pilar de CREA Y MONETIZA que mejor corresponde a tu necesidad prioritaria.</p></details>
+ </div>
+</section>
+
+<section class="s-fin">
+ <div class="fin-content"><p class="eyebrow light"><i></i> EMPIEZA CON CLARIDAD</p><h2>Tu experiencia tiene valor.<br/><em>Es momento de darle dirección.</em></h2><p>Identifica qué necesita tu negocio antes de decidir qué hacer después.</p><a class="cta cta-white" href={app}>INICIAR PREDIAGNÓSTICO CREA Y MONETIZA <b>↗</b></a><small>Patricia Loaiza Consultora · CREA Y MONETIZA®</small></div>
+ <img src={media+'01-visual-encabezado-ajedrez.png'} alt="" loading="lazy"/>
+</section>
+</main>
+
+<script>
+const cvx = document.querySelector('.cvx');
+if (cvx && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+ const revealGroups = [
+  ['.s-prob .head > *','up'],['.sym-grid > *','up'],['.s-rol .left > *','up'],['.steps > li','right'],
+  ['.viny-intro > *','up'],['.viny-profile > *','pop'],['.trans-heading > *','up'],['.trans-grid > *','up'],
+  ['.state-head > *','up'],['.state-grid > *','up'],['.fit-title > *','up'],['.fit-grid > *','pop'],
+  ['.ruta-heading > *','up'],['.ruta-list > *','right'],['.pos-copy > *','up'],['.pos-art','pop'],
+  ['.tend-head > *','up'],['.tend-list > *','right'],['.dep-head > *','up'],['.dep-roles > *','pop'],
+  ['.val-visual','left'],['.val-copy > *','up'],['.hit-copy > *','up'],['.off-copy > *','up'],
+  ['.off-card','right'],['.faq-head > *','up'],['.faq-list details','up'],['.fin-content > *','up']
+ ];
+ revealGroups.forEach(([selector,type]) => {
+  cvx.querySelectorAll(selector).forEach((el,i)=>{
+   el.dataset.reveal=type; el.style.setProperty('--delay',Math.min(i*90,450)+'ms');
+  });
+ });
+ const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}
+  });
+ },{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+ cvx.querySelectorAll('[data-reveal]').forEach(el=>observer.observe(el));
+}
+</script>
+
+</BaseLayout>
+<style>
+/* CREA VALOR: se conserva la arquitectura tipográfica, espacial y de movimiento de la landing de referencia. */
+:root{
+ --ink:#141414;--ink-2:#141414;--ink-3:#292020;
+ --violet-31:#B2030A;--violet-48:#E40714;--violet-63:#F04B54;
+ --lav:#F2BFC2;--lav-2:#F7DCDD;--paper:#F7F4EF;
+ --grey-95:#F1EDE7;--grey-90:#E5DED5;--txt:#514B47;--txt-2:#6B625D;--txt-3:#292421;--muted:#766E68;
+ --grad-dark:linear-gradient(95deg,#B2030A 1.6%,#E40714 59.7%,#F04B54 98.4%);
+ --grad-light:linear-gradient(115deg,#F7DCDD 4.3%,#F2BFC2 50%,#E40714 95.7%);
+ --card-shadow:drop-shadow(0 26px 28px rgba(20,20,20,.22)) drop-shadow(0 8px 9px rgba(20,20,20,.12));
+ --mont:"Montserrat",sans-serif;--pop:"Inter",sans-serif;--rhd:"Montserrat",sans-serif;
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap');
+.cvx{font-family:Inter,Arial,sans-serif;color:#141414}
+.cvx h1,.cvx h2,.cvx h3,.cvx .logo{font-family:Montserrat,Arial,sans-serif}
+.cvx p,.cvx li,.cvx small,.cvx a{font-family:Inter,Arial,sans-serif}
+.cvx .hero{background:#f7f4ef}
+.cvx .s-prob,.cvx .s-trans,.cvx .s-dep,.cvx .s-fin{background:#141414;color:#fff}
+.cvx .s-rol,.cvx .s-state,.cvx .s-pos,.cvx .s-val,.cvx .s-faq{background:#f2eee8}
+.cvx .s-viny,.cvx .s-fit,.cvx .s-tend,.cvx .s-off{background:#fff}
+.cvx .s-hit{background:#E40714;color:#fff}
+.cvx .g-dark{background:linear-gradient(95deg,#B2030A,#E40714 60%,#F04B54);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cvx .g-light{background:linear-gradient(115deg,#fff,#f7d5d7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cvx .cta{background:#E40714;color:#fff;box-shadow:0 12px 30px rgba(228,7,20,.24)}
+.cvx .cta:hover{background:#B2030A}
+.cvx .sym h3{color:#fff}
+.cvx .sym-dark{background:#E40714}
+.cvx .sym-dark h3,.cvx .sym-dark p{color:#fff}
+.cvx .stat{background:#E40714}
+.cvx .stat.dark{background:#141414}
+.cvx .hero-visual{filter:drop-shadow(0 20px 25px rgba(20,20,20,.12))}
+.cvx .viny-bio h3,.cvx .viny-bio h3 em{font-family:Montserrat,Arial,sans-serif}
+.cvx .s-faq .faq-list summary{color:#141414}
+.cvx .s-faq .faq-list details[open] summary{color:#E40714}
+.cvx .s-fin .cta,.cvx .s-hit .cta{background:#fff;color:#141414}
+.cvx [data-reveal]{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){
+ .cvx .hero-copy{animation:cvHeroIn .85s ease both}
+ .cvx .hero-visual{animation:cvHeroIn .95s .12s ease both}
+ @keyframes cvHeroIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+}
+</style>
