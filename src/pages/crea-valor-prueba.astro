@@ -34,37 +34,56 @@ const outcomes = [
 <BaseLayout title="CREA VALOR | Patricia Loaiza Consultora" description="Consultoría estratégica para organizar tu propuesta de valor, tu oferta y la dirección de tu negocio.">
 <main class="cvx">
 <section class="hero">
- <div class="hero-deco hero-deco-a"></div><div class="hero-deco hero-deco-b"></div>
- <div class="hero-top"><span>PL / PATRICIA LOAIZA CONSULTORA</span><span>CREA Y MONETIZA® — PILAR 01</span></div>
- <div class="hero-wrap">
+ <div class="wrap">
   <div class="hero-copy">
-   <p class="eyebrow"><i></i> CONSULTORÍA ESTRATÉGICA DE NEGOCIO</p>
-   <h1>Tu experiencia merece una estrategia <em>que le dé dirección.</em></h1>
-   <p class="hero-lead">Organiza tu propuesta de valor, estructura tu oferta y toma decisiones para construir un negocio coherente con lo que sabes hacer.</p>
-   <p class="hero-audience">Para terapeutas, coaches, consultores y profesionales del conocimiento.</p>
-   <a class="cta" href={app}>DESCUBRE QUÉ NECESITA TU NEGOCIO <b>↗</b></a>
-   <div class="hero-meta"><span>CONSULTORÍA 1:1</span><span>LO HACEMOS JUNTOS</span><span>METODOLOGÍA PROPIA</span></div>
+   <div class="logo" role="img" aria-label="Patricia Loaiza Consultora"><span class="f">Patricia</span><span class="ln"></span><span class="e">Loaiza</span><span class="d">Consultora</span></div>
+   <div class="hero-txt">
+    <p class="eyebrow"><i></i> CONSULTORÍA ESTRATÉGICA DE NEGOCIO</p>
+    <h1>Tu experiencia merece una estrategia <span class="g-dark">que le dé dirección.</span></h1>
+    <p class="lead">Organiza tu propuesta de valor, estructura tu oferta y toma decisiones para construir un negocio coherente con lo que sabes hacer.</p>
+    <p class="quote-s">Para terapeutas, coaches, consultores y profesionales del conocimiento.<br><b>Consultoría 1:1 · Lo hacemos juntos.</b></p>
+   </div>
+   <a class="cta" href={app}><span class="tx">DESCUBRE QUÉ NECESITA <span class="nw">TU NEGOCIO</span></span><span class="ar">↗</span></a>
   </div>
   <div class="hero-visual">
-   <img class="hero-main-img" src={media+'01-visual-encabezado-ajedrez.png'} alt="Piezas de ajedrez como metáfora de estrategia" fetchpriority="high"/>
-   <div class="hero-orbit"></div>
-   <div class="hero-stamp"><small>ESTRATEGIA</small><strong>CREA<br/><em>VALOR</em></strong><span>01 / 05</span></div>
-   <div class="hero-note">CLARIDAD<br/>ANTES QUE<br/>MÁS ACCIONES.</div>
+   <div class="hv-card"></div><div class="hv-glow"></div>
+   <img class="hv-photo" src={media+'01-visual-encabezado-ajedrez.png'} alt="Piezas de ajedrez como metáfora de estrategia" fetchpriority="high"/>
+   <div class="hv-mocks"><strong>CREA<br/><em>VALOR</em></strong><small>PILAR 01 / 05</small></div>
+   <div class="stat">CLARIDAD<br/>ANTES QUE<br/>MÁS ACCIONES.</div>
   </div>
  </div>
  <div class="hero-bottom"><span>UNA VISIÓN INTEGRAL DE TU NEGOCIO</span><span>DESLIZA PARA EXPLORAR ↓</span></div>
 </section>
 
 <section class="s-prob">
- <div class="section-label"><span>01 — EL PROBLEMA</span><i></i><span>RECONOCE TU PUNTO DE PARTIDA</span></div>
- <div class="prob-head"><h2>Ya sabes hacer tu trabajo.<br/>Ahora necesitas <em>ordenar el negocio.</em></h2><p>Ser excelente en tu profesión no significa que tu modelo de negocio, tu oferta y tu marketing estén conectados. Ahí es donde empieza el trabajo estratégico.</p></div>
- <div class="prob-list">{problems.map(([n,t,d])=><article><span class="prob-num">{n}<small>/05</small></span><div><h3>{t}</h3><p>{d}</p></div><b>↗</b></article>)}</div>
- <div class="prob-foot"><strong>El siguiente paso no es hacer más.</strong><span>Es comprender cómo se conectan las piezas de tu negocio.</span></div>
+ <div class="ticker" aria-hidden="true"><div class="track"><span>CREA VALOR ✳ ESTRATEGIA ✳ PROPUESTA DE VALOR ✳ DIRECCIÓN ✳ </span></div></div>
+ <div class="wrap">
+  <div class="head">
+   <h2 class="h2">Ya sabes hacer tu trabajo. <span class="g-dark">Ahora necesitas ordenar el negocio.</span></h2>
+   <p class="lead">Ser excelente en tu profesión no significa que tu modelo de negocio, tu oferta y tu marketing estén conectados. Ahí es donde empieza el trabajo estratégico.</p>
+  </div>
+  <div class="sym-grid">
+   {problems.map(([n,t,d],i)=><article class={'sym r'+(i+1)}><span class="n">{n} / 05</span><h3>{t}</h3><p>{d}</p><span class="chip">✳ Punto de partida</span></article>)}
+   <div class="sym-dark"><h3>El siguiente paso no es hacer más.</h3><p>Es comprender cómo se conectan las piezas de tu negocio.</p></div>
+  </div>
+ </div>
 </section>
 
 <section class="s-rol">
- <div class="rol-image"><img src={media+'01-crea-valor.png'} alt="Recurso visual de CREA VALOR" loading="lazy"/><span>ESTRATEGIA / 01</span></div>
- <div class="rol-copy"><p class="eyebrow light"><i></i> CAMBIO DE PERSPECTIVA</p><h2>No se trata de sumar tareas. Se trata de <em>dirigir con criterio.</em></h2><p>Una estrategia te permite comprender qué ofrecer, a quién, cómo comunicarlo y qué construir primero. Pasas de reaccionar a tomar decisiones con intención.</p><a class="text-link" href={app}>IDENTIFICA TU SIGUIENTE PASO <b>↗</b></a></div>
+ <div class="wrap"><div class="grid">
+  <div class="left">
+   <h2 class="h2">No se trata de sumar tareas. <span class="g-dark">Se trata de dirigir con criterio.</span></h2>
+   <p class="lead">Una estrategia te permite comprender qué ofrecer, a quién, cómo comunicarlo y qué construir primero. Pasas de reaccionar a tomar decisiones con intención.</p>
+   <div class="nota"><div class="pic"><img src={media+'01-crea-valor.png'} alt="Recurso visual de CREA VALOR" loading="lazy"/></div><div class="txt"><p>Primero comprendemos el negocio.</p><p>Después definimos qué necesita y en qué orden.</p></div></div>
+  </div>
+  <ol class="steps">
+   <li class="step"><span class="num">01</span><div class="c"><small>Diagnóstico</small><h3>Comprender la situación, la oferta y el mercado.</h3></div></li>
+   <li class="step i1"><span class="num">02</span><div class="c"><small>Propuesta de valor</small><h3>Aclarar a quién ayudas y qué hace diferente tu trabajo.</h3></div></li>
+   <li class="step i2"><span class="num">03</span><div class="c"><small>Oferta</small><h3>Organizar servicios, productos, alcances y portafolio.</h3></div></li>
+   <li class="step i1"><span class="num">04</span><div class="c"><small>Marketing</small><h3>Conectar posicionamiento, contenidos y demanda.</h3></div></li>
+   <li class="step dark"><span class="num">05</span><div class="c"><small>Dirección</small><h3>Definir decisiones y una hoja de ruta para avanzar.</h3></div></li>
+  </ol>
+ </div></div>
 </section>
 
 <section class="s-viny">
