@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const prediagnostico = 'https://app.soypatricialoaiza.com/';
+const phases = [
+  ['00','ONBOARDING','Comprender antes de transformar.','Reunimos la información clave sobre tu trayectoria, tu negocio, tus servicios y tus objetivos.'],
+  ['01','DIAGNÓSTICO INICIAL','Identificar qué necesita cambiar.','Analizamos tu modelo actual, detectamos brechas y establecemos las prioridades estratégicas.'],
+  ['02','INVESTIGACIÓN, ESTRATEGIA Y CONSULTORÍA','Construir un modelo coherente.','Trabajamos tu cliente, propuesta de valor, portafolio y decisiones comerciales.'],
+  ['03','ACTIVOS DE IA','Incorporar inteligencia a tu forma de trabajar.','Diseñamos recursos y herramientas de IA alineados con procesos concretos de tu negocio.'],
+  ['04','OFFBOARDING','Cerrar con claridad y autonomía.','Integramos lo construido y definimos una ruta de acción para continuar.']
+];
+const situations = [
+  ['01','Tu experiencia no se traduce en una oferta clara.','Sabes mucho y tienes trayectoria, pero te cuesta explicar qué te diferencia y por qué deberían elegirte.'],
+  ['02','Tu negocio depende demasiado de ti.','Cada cliente, entrega o venta exige que vuelvas a resolverlo todo desde cero.'],
+  ['03','No tienes prioridades estratégicas claras.','Hay muchas ideas y herramientas, pero no una ruta que te ayude a decidir qué hacer primero.']
+];
+---
+<BaseLayout title="CREA VALOR | Consultoría estratégica de negocio — Página de prueba" description="Propuesta de página de ventas para CREA VALOR, Pilar 1 de CREA Y MONETIZA. Página de prueba no indexable.">
+<main class="cv-page">
+  <section class="cv-hero">
+    <div class="cv-container cv-hero-grid">
+      <div class="cv-hero-copy">
+        <span class="cv-kicker"><i></i> PILAR 01 · CREA VALOR</span>
+        <p class="cv-overline">CONSULTORÍA ESTRATÉGICA DE NEGOCIO</p>
+        <h1>Tu experiencia tiene valor. <em>Tu negocio necesita dirección.</em></h1>
+        <p class="cv-lead">Convierte tus conocimientos y trayectoria en un modelo de negocio con una propuesta de valor clara, una oferta estructurada y decisiones estratégicas.</p>
+        <p class="cv-sub">Consultoría colaborativa 1:1 para profesionales del conocimiento, terapeutas, coaches y expertos.</p>
+        <div class="cv-actions">
+          <a class="cv-button" href={prediagnostico}>INICIAR MI PREDIAGNÓSTICO <span aria-hidden="true">↗</span></a>
+          <a class="cv-text-link" href="#metodo">Conoce el proceso <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="cv-proofline"><span>CREA Y MONETIZA®</span><b></b><span>LO HACEMOS JUNTOS</span></div>
+      </div>
+      <div class="cv-hero-art" aria-label="Composición abstracta de piezas de ajedrez de cristal rojo">
+        <div class="cv-art-glow"></div><div class="cv-chess-board"></div>
+        <div class="cv-chess-piece cv-piece-back">♟</div>
+        <div class="cv-chess-piece cv-piece-main">♛</div>
+        <div class="cv-art-caption"><span>01 / 05</span><span>ESTRATEGIA · VALOR · DIRECCIÓN</span></div>
+      </div>
+    </div>
+    <div class="cv-scroll">UNA ESTRATEGIA PARA LO QUE VIENE <span>↓</span></div>
+  </section>
+
+  <section class="cv-section cv-light">
+    <div class="cv-container">
+      <div class="cv-section-heading">
+        <span class="cv-kicker"><i></i> ¿TE RESULTA FAMILIAR?</span>
+        <h2>Has construido experiencia. <em>¿Tu negocio está organizado para aprovecharla?</em></h2>
+        <p>La trayectoria profesional puede ser una ventaja competitiva. Pero sin una oferta definida y una dirección estratégica, ese valor puede permanecer disperso.</p>
+      </div>
+      <div class="cv-situation-grid">
+        {situations.map(([n,title,body]) => <article class="cv-situation"><span>{n}</span><div><h3>{title}</h3><p>{body}</p></div><b aria-hidden="true">↗</b></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-section cv-dark cv-shift">
+    <div class="cv-container cv-two-col">
+      <div><span class="cv-kicker"><i></i> EL CAMBIO</span><h2>No necesitas empezar de cero. <em>Necesitas ordenar lo que ya has construido.</em></h2></div>
+      <div class="cv-change-copy"><p>Imagina tener claridad sobre a quién ayudas, qué problema resuelves, cómo organizar tus servicios y cuáles son las decisiones que pueden mover tu negocio hacia adelante.</p><p>No se trata de hacer más cosas. Se trata de conectar tu experiencia con una estructura que puedas dirigir.</p><a class="cv-button cv-button-outline" href={prediagnostico}>IDENTIFICAR MI SIGUIENTE PASO ↗</a></div>
+    </div>
+  </section>
+
+  <section class="cv-section cv-paper" id="metodo">
+    <div class="cv-container">
+      <div class="cv-section-heading cv-center">
+        <span class="cv-kicker"><i></i> EL MÉTODO CREA Y MONETIZA®</span>
+        <h2>De la experiencia dispersa a <em>una estrategia con dirección.</em></h2>
+        <p>Un proceso de cinco fases que parte de tu realidad y avanza hacia decisiones y activos concretos.</p>
+      </div>
+      <div class="cv-phase-list">
+        {phases.map(([n,name,title,body]) => <article class="cv-phase"><span class="cv-phase-no">{n}</span><div class="cv-phase-name">{name}</div><div class="cv-phase-content"><h3>{title}</h3><p>{body}</p></div><span class="cv-phase-mark">+</span></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-section cv-red">
+    <div class="cv-container cv-deliverables">
+      <div><span class="cv-kicker cv-kicker-white"><i></i> QUÉ VAMOS A CONSTRUIR</span><h2>Claridad estratégica que se convierte en <em>decisiones y entregables.</em></h2><p>El alcance se define a partir del diagnóstico y de las necesidades reales de tu negocio.</p><a class="cv-button cv-button-white" href={prediagnostico}>COMENZAR EL PREDIAGNÓSTICO ↗</a></div>
+      <div class="cv-deliverable-list">
+        <article><span>01</span><div><h3>Visión organizada</h3><p>Comprensión de tu situación actual y oportunidades.</p></div></article>
+        <article><span>02</span><div><h3>Propuesta de valor</h3><p>Claridad sobre a quién ayudas y qué valor aportas.</p></div></article>
+        <article><span>03</span><div><h3>Portafolio de servicios</h3><p>Una arquitectura de ofertas con alcances definidos.</p></div></article>
+        <article><span>04</span><div><h3>Dirección estratégica</h3><p>Prioridades y hoja de ruta para orientar decisiones.</p></div></article>
+        <article><span>05</span><div><h3>Activos metodológicos de IA</h3><p>Recursos que apoyan procesos de tu negocio.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-section cv-light">
+    <div class="cv-container cv-about">
+      <div class="cv-about-image"><img src="/images/patricia-loaiza.webp" alt="Patricia Loaiza, consultora de marketing y negocios" loading="lazy"/><span>PATRICIA LOAIZA · CONSULTORA</span></div>
+      <div><span class="cv-kicker"><i></i> QUIÉN TE ACOMPAÑA</span><h2>Estrategia con criterio. <em>Trabajo colaborativo.</em></h2><p>Soy Patricia Loaiza, consultora de marketing y negocios. Integro estrategia, estructuración de ofertas, marketing y herramientas digitales para acompañar a profesionales del conocimiento a organizar y desarrollar sus negocios.</p><p>No parto de construir lo que alguien supone que necesita. Primero revisamos tu situación; después definimos qué conviene resolver y cómo avanzar.</p><a class="cv-button" href={prediagnostico}>CONOCER QUÉ NECESITA MI NEGOCIO ↗</a></div>
+    </div>
+  </section>
+
+  <section class="cv-section cv-dark cv-collab">
+    <div class="cv-container">
+      <div class="cv-section-heading"><span class="cv-kicker"><i></i> LA MODALIDAD</span><h2>No tienes que hacerlo solo. <em>Lo hacemos juntos.</em></h2><p>Una consultoría colaborativa 1:1. Construimos la estrategia contigo; tú participas en las decisiones y lideras la ejecución.</p></div>
+      <div class="cv-collab-grid"><article><span>MI RESPONSABILIDAD</span><h3>Orientar y estructurar</h3><ul><li>Analizar tu negocio.</li><li>Facilitar decisiones estratégicas.</li><li>Desarrollar los materiales acordados.</li><li>Definir prioridades y ruta de acción.</li></ul></article><article><span>TU RESPONSABILIDAD</span><h3>Decidir y ejecutar</h3><ul><li>Compartir información de tu negocio.</li><li>Participar en el trabajo colaborativo.</li><li>Validar las decisiones.</li><li>Ejecutar las acciones acordadas.</li></ul></article></div>
+    </div>
+  </section>
+
+  <section class="cv-section cv-paper cv-faq">
+    <div class="cv-container cv-two-col"><div><span class="cv-kicker"><i></i> PREGUNTAS FRECUENTES</span><h2>Antes de dar el siguiente paso.</h2><p>Estas respuestas te ayudan a entender el alcance de CREA VALOR.</p></div><div class="cv-faq-list">
+      <details><summary>¿Esta consultoría es para profesionales que ya tienen clientes?</summary><p>Sí. Está dirigida principalmente a profesionales con experiencia, conocimientos, servicios o clientes que necesitan estructurar mejor su negocio.</p></details>
+      <details><summary>¿Tengo que tener una idea de negocio definida?</summary><p>No necesariamente. Trabajaremos sobre lo que ya has construido y las oportunidades que identifiquemos.</p></details>
+      <details><summary>¿Patricia implementa los cambios por mí?</summary><p>La modalidad es colaborativa: construimos juntos la estrategia y tú lideras la ejecución. La implementación técnica se contrata por separado.</p></details>
+      <details><summary>¿La consultoría garantiza más ventas?</summary><p>No. Trabajamos sobre la claridad del modelo, la propuesta de valor, la oferta y las decisiones estratégicas. Los resultados dependen también de la ejecución y del mercado.</p></details>
+      <details><summary>¿Cómo sé si CREA VALOR es el servicio que necesito?</summary><p>Realizando el prediagnóstico oficial CREA Y MONETIZA. Allí identificaremos cuál de los cinco pilares corresponde mejor a tu situación.</p></details>
+    </div></div>
+  </section>
+
+  <section class="cv-final">
+    <div class="cv-container cv-final-inner"><span class="cv-kicker cv-kicker-white"><i></i> TU SIGUIENTE DECISIÓN EMPIEZA AQUÍ</span><h2>Tu experiencia ya tiene valor. <em>Démosle dirección.</em></h2><p>Antes de decidir qué construir, identifica qué necesita tu negocio.</p><a class="cv-button cv-button-white" href={prediagnostico}>INICIAR PREDIAGNÓSTICO CREA Y MONETIZA ↗</a><small>Un primer paso para comprender tu situación y orientar la siguiente decisión.</small></div>
+  </section>
+</main>
+</BaseLayout>
+
+<style>
+:global(:root){--cv-red:#E40714;--cv-deep:#B2030A;--cv-black:#141414;--cv-white:#fff;--cv-paper:#f7f6f3}
+.cv-page{font-family:'DM Sans',sans-serif;color:var(--cv-black);overflow:hidden}.cv-container{width:min(1160px,calc(100% - 48px));margin:auto}.cv-page h1,.cv-page h2,.cv-page h3{font-family:'Playfair Display',Georgia,serif;letter-spacing:-.035em;line-height:1.08}.cv-page h1{font-size:clamp(3rem,6.5vw,6.2rem);margin:24px 0}.cv-page h2{font-size:clamp(2.35rem,4.5vw,4.3rem);margin:18px 0}.cv-page h1 em,.cv-page h2 em{font-style:normal;color:var(--cv-red)}.cv-page p{line-height:1.75}.cv-hero{background:var(--cv-black);color:white;position:relative;padding:84px 0 60px;min-height:700px}.cv-hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}.cv-kicker{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.16em;color:var(--cv-red)}.cv-kicker i{width:8px;height:8px;background:var(--cv-red);display:inline-block;transform:rotate(45deg)}.cv-overline{font-size:.75rem;letter-spacing:.18em;font-weight:700;color:#aaa;margin:28px 0 0}.cv-lead{font-size:1.16rem;color:#e0e0e0;max-width:640px}.cv-sub{font-size:.9rem;color:#aaa}.cv-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin:34px 0}.cv-button{display:inline-flex;align-items:center;justify-content:center;gap:22px;background:var(--cv-red);color:white;padding:17px 22px;font-size:.76rem;font-weight:800;letter-spacing:.08em;border:1px solid var(--cv-red);transition:.2s}.cv-button:hover{background:var(--cv-deep);border-color:var(--cv-deep);transform:translateY(-2px)}.cv-text-link{font-size:.85rem;color:white;border-bottom:1px solid #666;padding:10px 0}.cv-proofline{display:flex;gap:13px;align-items:center;color:#999;font-size:.65rem;letter-spacing:.13em}.cv-proofline b{height:4px;width:4px;background:var(--cv-red);transform:rotate(45deg)}.cv-hero-art{height:500px;position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate;background:radial-gradient(ellipse at 50% 55%,rgba(228,7,20,.22),transparent 56%)}.cv-art-glow{position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(228,7,20,.17);filter:blur(55px)}.cv-chess-board{position:absolute;width:440px;height:270px;bottom:64px;transform:perspective(650px) rotateX(62deg) rotateZ(-12deg);background:repeating-conic-gradient(from 0deg,#262626 0% 25%,#444 0% 50%) 50%/90px 90px;border:1px solid #777;box-shadow:0 25px 70px #000}.cv-chess-piece{position:absolute;font-family:Georgia,serif;line-height:1;color:transparent;background:linear-gradient(135deg,#fff 0%,#ff7d83 22%,#e40714 48%,#790008 75%,#fff 100%);background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 12px 12px rgba(228,7,20,.4));z-index:2}.cv-piece-main{font-size:clamp(220px,27vw,340px);top:45px;left:50%;transform:translateX(-50%)}.cv-piece-back{font-size:145px;left:8%;top:160px;opacity:.42;transform:rotate(-12deg)}.cv-art-caption{position:absolute;bottom:4px;left:0;right:0;display:flex;justify-content:space-between;color:#888;font-size:.62rem;letter-spacing:.15em}.cv-scroll{width:min(1160px,calc(100% - 48px));margin:60px auto 0;border-top:1px solid #333;padding-top:18px;color:#777;font-size:.62rem;letter-spacing:.16em;display:flex;justify-content:space-between}.cv-scroll span{color:var(--cv-red)}.cv-section{padding:105px 0}.cv-light{background:#fff}.cv-paper{background:var(--cv-paper)}.cv-dark{background:var(--cv-black);color:white}.cv-section-heading{max-width:780px;margin-bottom:50px}.cv-section-heading h2{max-width:780px}.cv-section-heading p{max-width:660px;color:#777}.cv-dark .cv-section-heading p,.cv-dark p{color:#bbb}.cv-situation-grid{border-top:1px solid #ddd}.cv-situation{display:grid;grid-template-columns:70px 1fr 30px;gap:20px;align-items:start;padding:28px 0;border-bottom:1px solid #ddd}.cv-situation>span{font-size:.78rem;color:var(--cv-red);font-weight:800;letter-spacing:.12em}.cv-situation h3{font-size:1.65rem;margin:0 0 8px}.cv-situation p{margin:0;max-width:700px}.cv-situation>b{color:var(--cv-red);font-size:1.3rem}.cv-two-col{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}.cv-change-copy{padding-top:38px}.cv-change-copy p{font-size:1.08rem}.cv-button-outline{background:transparent;border-color:#777;margin-top:20px}.cv-button-outline:hover{background:var(--cv-red);border-color:var(--cv-red)}.cv-center{text-align:center;margin-left:auto;margin-right:auto}.cv-center p{margin-left:auto;margin-right:auto}.cv-phase-list{border-top:1px solid #d5d2cc}.cv-phase{display:grid;grid-template-columns:65px 245px 1fr 30px;gap:20px;align-items:start;padding:30px 0;border-bottom:1px solid #d5d2cc}.cv-phase-no{font-size:1.35rem;color:var(--cv-red);font-weight:700}.cv-phase-name{font-size:.7rem;font-weight:800;letter-spacing:.12em;color:#777;padding-top:7px}.cv-phase h3{font-size:1.55rem;margin:0 0 8px}.cv-phase p{margin:0;color:#777}.cv-phase-mark{font-size:1.3rem;color:var(--cv-red);text-align:right}.cv-red{background:var(--cv-red);color:white}.cv-kicker-white{color:white}.cv-kicker-white i{background:white}.cv-deliverables{display:grid;grid-template-columns:.9fr 1.1fr;gap:85px;align-items:center}.cv-red h2 em{color:#141414}.cv-red p{color:#ffe1e2}.cv-button-white{background:white;border-color:white;color:var(--cv-black);margin-top:24px}.cv-button-white:hover{background:#141414;border-color:#141414;color:white}.cv-deliverable-list{border-top:1px solid rgba(255,255,255,.5)}.cv-deliverable-list article{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.5)}.cv-deliverable-list article>span{font-size:.75rem;font-weight:800;color:#ffd1d3}.cv-deliverable-list h3{font-size:1.35rem;margin:0 0 5px}.cv-deliverable-list p{margin:0;font-size:.88rem}.cv-about{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}.cv-about-image{position:relative;background:#eee;min-height:490px}.cv-about-image img{width:100%;height:490px;object-fit:cover;object-position:center top}.cv-about-image>span{position:absolute;bottom:0;left:0;background:var(--cv-black);color:white;padding:12px 15px;font-size:.65rem;letter-spacing:.13em}.cv-about p{max-width:620px}.cv-collab{background:#141414}.cv-collab-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cv-collab-grid article{padding:34px;border:1px solid #444}.cv-collab-grid article>span{color:var(--cv-red);font-size:.68rem;font-weight:800;letter-spacing:.14em}.cv-collab-grid h3{font-size:1.8rem;margin:16px 0}.cv-collab-grid ul{padding-left:18px;color:#ccc;line-height:2}.cv-faq-list details{border-bottom:1px solid #d5d2cc;padding:20px 0}.cv-faq-list details:first-child{border-top:1px solid #d5d2cc}.cv-faq-list summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}.cv-faq-list summary:after{content:'+';color:var(--cv-red);font-size:1.3rem}.cv-faq-list details[open] summary:after{content:'−'}.cv-faq-list details p{margin:12px 0 0}.cv-final{background:#141414;color:white;padding:110px 0;text-align:center;position:relative;overflow:hidden}.cv-final:before{content:'';position:absolute;width:500px;height:500px;border:1px solid rgba(228,7,20,.28);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 60px rgba(228,7,20,.035),0 0 0 120px rgba(228,7,20,.025)}.cv-final-inner{position:relative;z-index:1}.cv-final h2{max-width:850px;margin:22px auto}.cv-final h2 em{color:var(--cv-red)}.cv-final p{color:#ccc}.cv-final small{display:block;color:#888;margin-top:20px}.cv-page a:focus-visible,.cv-page summary:focus-visible{outline:3px solid var(--cv-red);outline-offset:4px}
+@media(max-width:900px){.cv-hero-grid,.cv-deliverables,.cv-about{grid-template-columns:1fr;gap:42px}.cv-hero{padding-top:65px}.cv-hero-art{height:420px;max-width:620px;margin:auto;width:100%}.cv-two-col{gap:30px}.cv-change-copy{padding-top:0}.cv-phase{grid-template-columns:55px 190px 1fr 20px}.cv-about-image{max-width:520px}.cv-about-image img{height:440px}.cv-deliverable-list{margin-top:10px}}
+@media(max-width:620px){.cv-container{width:min(100% - 36px,1160px)}.cv-hero{padding:52px 0 34px;min-height:0}.cv-hero-grid{gap:12px}.cv-page h1{font-size:clamp(2.8rem,13vw,4.1rem)}.cv-hero-art{height:330px;margin-top:4px}.cv-chess-board{width:300px;height:190px;bottom:44px;background-size:62px 62px}.cv-piece-main{font-size:235px;top:5px}.cv-piece-back{font-size:95px;top:100px}.cv-art-caption{font-size:.52rem}.cv-scroll{margin-top:30px}.cv-section{padding:70px 0}.cv-situation{grid-template-columns:35px 1fr 18px;gap:12px;padding:23px 0}.cv-situation h3{font-size:1.35rem}.cv-phase{grid-template-columns:42px 1fr 18px;gap:10px;padding:23px 0}.cv-phase-name{grid-column:2}.cv-phase-content{grid-column:2}.cv-phase-mark{grid-column:3;grid-row:1}.cv-phase h3{font-size:1.35rem}.cv-collab-grid{grid-template-columns:1fr}.cv-collab-grid article{padding:25px}.cv-about-image,.cv-about-image img{min-height:350px;height:350px}.cv-actions{align-items:flex-start;flex-direction:column;gap:14px}.cv-button{width:100%;justify-content:space-between}.cv-final{padding:80px 0}.cv-page h2{font-size:clamp(2.2rem,10vw,3.2rem)}}
+</style>
