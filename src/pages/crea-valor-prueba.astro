@@ -3,32 +3,32 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 const app = 'https://app.soypatricialoaiza.com/';
 const media = 'https://soypatricialoaiza.com/wp-content/uploads/2026/12/';
 const problems = [
- ['01','Tu experiencia no se traduce en una oferta clara','Sabes hacer tu trabajo, pero explicar qué vendes, a quién ayudas y por qué elegirte no siempre es sencillo.'],
- ['02','Tu propuesta de valor se queda corta','Tu recorrido tiene valor, pero no está organizado en una oferta que lo comunique con claridad.'],
- ['03','Tu marketing funciona por acciones sueltas','Publicas, respondes y pruebas, sin que todas las acciones sigan una misma dirección.'],
- ['04','Cada decisión parece empezar de cero','Te falta un criterio estratégico para priorizar y evaluar oportunidades.'],
- ['05','Tu negocio depende demasiado de ti','Sin estructura, cada tarea, decisión y seguimiento vuelve a tus manos.']
+ ['01','Tienes experiencia, pero no una oferta clara','Sabes mucho y has desarrollado capacidades, pero todavía no sabes cómo convertirlas en una propuesta comercial.'],
+ ['02','Tienes varias ideas y no sabes cuál desarrollar','Necesitas reconocer qué conocimiento puede convertirse en una oportunidad de negocio.'],
+ ['03','No tienes claro a quién puedes ayudar','Te cuesta conectar lo que sabes con una necesidad concreta del mercado.'],
+ ['04','Tu experiencia está dispersa','Todavía no has organizado tus conocimientos en un producto o servicio definido.'],
+ ['05','No sabes qué vender ni cómo presentarlo','Necesitas una propuesta de valor y una ruta para llevarla al mercado.']
 ];
 const capabilities = [
- ['01','Estrategia','Comprende el modelo de negocio y define prioridades.'],
- ['02','Propuesta de valor','Aclara a quién ayudas y qué hace diferente tu trabajo.'],
- ['03','Oferta','Organiza servicios, productos, alcances y portafolio.'],
- ['04','Marketing','Conecta posicionamiento, contenidos y demanda.'],
- ['05','Dirección','Define decisiones y una hoja de ruta para avanzar.']
+ ['01','Conocimiento','Reconoce y organiza lo que sabes y la experiencia que has construido.'],
+ ['02','Oportunidad','Identifica a quién puedes ayudar y qué necesidad puedes resolver.'],
+ ['03','Propuesta de valor','Define por qué tu solución tiene sentido para ese cliente.'],
+ ['04','Oferta','Estructura el producto o servicio que vas a llevar al mercado.'],
+ ['05','Modelo de negocio','Conecta tu oferta, comercialización, recursos y ruta de acción.']
 ];
 const route = [
- ['01','Diagnóstico','Comprendemos tu situación, tu oferta, tu mercado y el momento del negocio.'],
- ['02','Investigación','Contrastamos información, identificamos brechas y oportunidades prioritarias.'],
- ['03','Estrategia','Construimos contigo la propuesta de valor, la oferta y las decisiones clave.'],
- ['04','Activos de IA','Preparamos recursos de apoyo alineados con las necesidades identificadas.'],
- ['05','Cierre y ruta','Consolidamos entregables, prioridades y próximos pasos.']
+ ['00','Onboarding','Reconocemos tu trayectoria, conocimientos, capacidades, recursos y objetivos.'],
+ ['01','Diagnóstico inicial','Identificamos oportunidades de monetización y qué conocimiento tiene sentido convertir en una oferta.'],
+ ['02','Investigación, estrategia y consultoría','Definimos cliente, propuesta de valor, producto o servicio y modelo de negocio.'],
+ ['03','Activos de IA','Creamos recursos de apoyo alineados con tu oferta, tu método y tu forma de trabajar.'],
+ ['04','Offboarding','Integramos la estrategia y definimos la ruta para desarrollar y llevar tu oferta al mercado.']
 ];
 const outcomes = [
- ['Una lectura estratégica','Diagnóstico de situación, brechas y oportunidades.'],
- ['Una propuesta de valor','Definición de público, necesidad atendida y diferenciación.'],
- ['Una oferta organizada','Servicios y productos con estructura y alcances claros.'],
- ['Dirección de marketing','Criterios para conectar posicionamiento, contenidos y demanda.'],
- ['Una hoja de ruta','Decisiones y acciones priorizadas para tu siguiente etapa.']
+ ['Reconoces el valor de tu conocimiento','Identificas qué puedes convertir en una oportunidad de negocio.'],
+ ['Tienes una oferta definida','Sabes qué ofrecer, a quién y qué problema puedes resolver.'],
+ ['Cuentas con un modelo de negocio','Comprendes cómo conectar tu propuesta con clientes y generación de ingresos.'],
+ ['Tienes una ruta para avanzar','Sabes qué decisiones tomar y qué acciones ejecutar para salir al mercado.'],
+ ['Diriges tu conocimiento con independencia','Tienes un cerebro de negocio propio para alimentar cualquier IA, enseñar tu metodología y delegar sin perder tu esencia.']
 ];
 ---
 <BaseLayout title="CREA VALOR | Patricia Loaiza Consultora" description="Consultoría estratégica para organizar tu propuesta de valor, tu oferta y la dirección de tu negocio.">
@@ -39,11 +39,11 @@ const outcomes = [
    <div class="logo" role="img" aria-label="Patricia Loaiza Consultora"><span class="f">Patricia</span><span class="ln"></span><span class="e">Loaiza</span><span class="d">Consultora</span></div>
    <div class="hero-txt">
     <p class="eyebrow"><i></i> CONSULTORÍA ESTRATÉGICA DE NEGOCIO</p>
-    <h1>Tu experiencia merece una estrategia <span class="g-dark">que le dé dirección.</span></h1>
-    <p class="lead">Organiza tu propuesta de valor, estructura tu oferta y toma decisiones para construir un negocio coherente con lo que sabes hacer.</p>
-    <p class="quote-s">Para terapeutas, coaches, consultores y profesionales del conocimiento.<br><b>Consultoría 1:1 · Lo hacemos juntos.</b></p>
+    <h1>Convierte lo que sabes en una oferta <span class="g-dark">que puedas monetizar.</span></h1>
+    <p class="lead">Tienes conocimientos, experiencia y capacidades que pueden convertirse en una oportunidad de negocio. Identificamos su valor, estructuramos tu oferta y construimos la estrategia para llevarla al mercado.</p>
+    <p class="quote-s">Para profesionales, expertos, terapeutas, coaches y consultores.<br><b>Consultoría 1:1 · Lo hacemos juntos.</b></p>
    </div>
-   <a class="cta" href={app}><span class="tx">DESCUBRE QUÉ NECESITA <span class="nw">TU NEGOCIO</span></span><span class="ar">↗</span></a>
+   <a class="cta" href={app}><span class="tx">INICIA TU <span class="nw">PREDIAGNÓSTICO</span></span><span class="ar">↗</span></a>
   </div>
   <div class="hero-visual">
    <div class="hv-card"></div><div class="hv-glow"></div>
@@ -52,19 +52,19 @@ const outcomes = [
    <div class="stat">CLARIDAD<br/>ANTES QUE<br/>MÁS ACCIONES.</div>
   </div>
  </div>
- <div class="hero-bottom"><span>UNA VISIÓN INTEGRAL DE TU NEGOCIO</span><span>DESLIZA PARA EXPLORAR ↓</span></div>
+ <div class="hero-bottom"><span>DE TU CONOCIMIENTO A UNA OFERTA MONETIZABLE</span><span>DESLIZA PARA EXPLORAR ↓</span></div>
 </section>
 
 <section class="s-prob">
  <div class="ticker" aria-hidden="true"><div class="track"><span>CREA VALOR ✳ ESTRATEGIA ✳ PROPUESTA DE VALOR ✳ DIRECCIÓN ✳ </span></div></div>
  <div class="wrap">
   <div class="head">
-   <h2 class="h2">Ya sabes hacer tu trabajo. <span class="g-dark">Ahora necesitas ordenar el negocio.</span></h2>
-   <p class="lead">Ser excelente en tu profesión no significa que tu modelo de negocio, tu oferta y tu marketing estén conectados. Ahí es donde empieza el trabajo estratégico.</p>
+   <h2 class="h2">Tienes experiencia y conocimientos. <span class="g-dark">¿Pero sabes cómo convertirlos en una oferta?</span></h2>
+   <p class="lead">Tener conocimientos no significa tener claro qué vender, a quién ayudar o cómo convertir tu experiencia en una solución por la que alguien esté dispuesto a pagar.</p>
   </div>
   <div class="sym-grid">
    {problems.map(([n,t,d],i)=><article class={'sym r'+(i+1)}><span class="n">{n} / 05</span><h3>{t}</h3><p>{d}</p><span class="chip">✳ Punto de partida</span></article>)}
-   <div class="sym-dark"><h3>El siguiente paso no es hacer más.</h3><p>Es comprender cómo se conectan las piezas de tu negocio.</p></div>
+   <div class="sym-dark"><h3>No necesitas tener todas las respuestas.</h3><p>Necesitas una estrategia para darle forma comercial a lo que sabes.</p></div>
   </div>
  </div>
 </section>
@@ -72,16 +72,16 @@ const outcomes = [
 <section class="s-rol">
  <div class="wrap"><div class="grid">
   <div class="left">
-   <h2 class="h2">No se trata de sumar tareas. <span class="g-dark">Se trata de dirigir con criterio.</span></h2>
-   <p class="lead">Una estrategia te permite comprender qué ofrecer, a quién, cómo comunicarlo y qué construir primero. Pasas de reaccionar a tomar decisiones con intención.</p>
-   <div class="nota"><div class="pic"><img src={media+'01-crea-valor.png'} alt="Recurso visual de CREA VALOR" loading="lazy"/></div><div class="txt"><p>Primero comprendemos el negocio.</p><p>Después definimos qué necesita y en qué orden.</p></div></div>
+   <h2 class="h2">Tu conocimiento puede convertirse en <span class="g-dark">un negocio con dirección.</span></h2>
+   <p class="lead">Reconocemos el valor de tu experiencia, identificamos una oportunidad, definimos a quién puedes ayudar y estructuramos una oferta que puedas llevar al mercado.</p>
+   <div class="nota"><div class="pic"><img src={media+'01-crea-valor.png'} alt="Recurso visual de CREA VALOR" loading="lazy"/></div><div class="txt"><p>Primero reconocemos lo que sabes.</p><p>Después le damos forma a una oferta con sentido comercial.</p></div></div>
   </div>
   <ol class="steps">
-   <li class="step"><span class="num">01</span><div class="c"><small>Diagnóstico</small><h3>Comprender la situación, la oferta y el mercado.</h3></div></li>
-   <li class="step i1"><span class="num">02</span><div class="c"><small>Propuesta de valor</small><h3>Aclarar a quién ayudas y qué hace diferente tu trabajo.</h3></div></li>
-   <li class="step i2"><span class="num">03</span><div class="c"><small>Oferta</small><h3>Organizar servicios, productos, alcances y portafolio.</h3></div></li>
-   <li class="step i1"><span class="num">04</span><div class="c"><small>Marketing</small><h3>Conectar posicionamiento, contenidos y demanda.</h3></div></li>
-   <li class="step dark"><span class="num">05</span><div class="c"><small>Dirección</small><h3>Definir decisiones y una hoja de ruta para avanzar.</h3></div></li>
+   <li class="step"><span class="num">01</span><div class="c"><small>Conocimiento</small><h3>Reconocer lo que sabes y el valor de tu experiencia.</h3></div></li>
+   <li class="step i1"><span class="num">02</span><div class="c"><small>Oportunidad</small><h3>Identificar a quién puedes ayudar y qué necesidad resolver.</h3></div></li>
+   <li class="step i2"><span class="num">03</span><div class="c"><small>Propuesta de valor</small><h3>Definir una solución relevante para un cliente concreto.</h3></div></li>
+   <li class="step i1"><span class="num">04</span><div class="c"><small>Oferta</small><h3>Estructurar el producto o servicio que vas a ofrecer.</h3></div></li>
+   <li class="step dark"><span class="num">05</span><div class="c"><small>Modelo de negocio</small><h3>Conectar tu oferta con la comercialización y una ruta al mercado.</h3></div></li>
   </ol>
  </div></div>
 </section>
@@ -92,33 +92,33 @@ const outcomes = [
 </section>
 
 <section class="s-trans">
- <div class="trans-heading"><p class="eyebrow light"><i></i> LA TRANSFORMACIÓN</p><h2>De profesional reactivo a <em>negocio con dirección.</em></h2><p>El trabajo estratégico conecta las decisiones que hoy están dispersas.</p></div>
- <div class="trans-grid"><article><span>ANTES</span><h3>Proveedor de servicios sin estructura</h3><ul><li>Explicas tus servicios de muchas maneras.</li><li>Preparas cada propuesta desde cero.</li><li>Publicas sin una línea estratégica.</li><li>Priorizas según la urgencia.</li><li>Te cuesta ver el siguiente paso.</li></ul></article><div class="trans-arrow">→</div><article class="trans-after"><span>DESPUÉS</span><h3>Profesional que dirige su negocio</h3><ul><li>Comunicas una propuesta comprensible.</li><li>Organizas una oferta con alcances claros.</li><li>Conectas marketing y objetivos.</li><li>Decides con prioridades.</li><li>Avanzas con una hoja de ruta.</li></ul></article></div>
+ <div class="trans-heading"><p class="eyebrow light"><i></i> LA TRANSFORMACIÓN</p><h2>De tener conocimientos e ideas dispersas a <em>una oferta que puedes monetizar.</em></h2><p>El trabajo estratégico convierte tu experiencia en una propuesta concreta y una ruta para llevarla al mercado.</p></div>
+ <div class="trans-grid"><article><span>ANTES</span><h3>Conocimiento e ideas sin convertir en oferta</h3><ul><li>No sabes qué conocimiento desarrollar.</li><li>Tienes ideas, pero no sabes cuál priorizar.</li><li>No tienes claro a quién ayudar.</li><li>No has definido qué solución ofrecer.</li><li>No sabes cómo llevarla al mercado.</li></ul></article><div class="trans-arrow">→</div><article class="trans-after"><span>DESPUÉS</span><h3>Profesional con una oferta estructurada</h3><ul><li>Reconoces el valor de tu experiencia.</li><li>Sabes a quién puedes ayudar.</li><li>Tienes una propuesta de valor definida.</li><li>Cuentas con un producto o servicio estructurado.</li><li>Tienes una ruta para salir al mercado.</li></ul></article></div>
  <p class="fineprint">La consultoría aporta claridad y estructura. La ejecución y los resultados también dependen de las decisiones y acciones que lleves a la práctica.</p>
 </section>
 
 <section class="s-state">
- <div class="state-head"><p class="eyebrow"><i></i> LO QUE VAMOS A ESTRUCTURAR</p><h2>Cinco capacidades conectadas. <em>Una visión integral.</em></h2><p>En CREA VALOR trabajamos los fundamentos que permiten que tu experiencia se convierta en una propuesta clara y un negocio con dirección.</p></div>
+ <div class="state-head"><p class="eyebrow"><i></i> LO QUE VAMOS A ESTRUCTURAR</p><h2>De tu conocimiento a una oportunidad de negocio. <em>Una oferta con sentido.</em></h2><p>Trabajamos los componentes que permiten convertir lo que sabes en una solución relevante para un cliente y en una propuesta comercial estructurada.</p></div>
  <div class="state-grid">{capabilities.map(([n,t,d])=><article><span>{n}</span><div class="state-symbol">{n==='01'?'◈':n==='02'?'✳':n==='03'?'◇':n==='04'?'⌁':'◎'}</div><h3>{t}</h3><p>{d}</p></article>)}</div>
 </section>
 
 <section class="s-fit">
- <div class="fit-title"><p class="eyebrow"><i></i> ¿ES PARA TI?</p><h2>Un proceso para profesionales que quieren <em>tomar las riendas.</em></h2></div>
- <div class="fit-grid"><article><h3><b>✓</b> CREA VALOR es para ti si…</h3><ul><li>Tienes experiencia o una práctica profesional en marcha.</li><li>Quieres ordenar y diferenciar tu propuesta de valor.</li><li>Necesitas estructurar tus servicios o productos.</li><li>Quieres conectar tu marketing con una estrategia de negocio.</li><li>Estás dispuesto a participar, decidir y ejecutar.</li></ul></article><article class="fit-no"><h3><b>×</b> No es para ti si…</h3><ul><li>Buscas que alguien implemente todo por ti dentro de esta consultoría.</li><li>Esperas resultados garantizados de ventas o ingresos.</li><li>No quieres involucrarte en las decisiones.</li><li>Buscas un curso grabado o una fórmula rápida.</li></ul></article></div>
+ <div class="fit-title"><p class="eyebrow"><i></i> ¿ES PARA TI?</p><h2>Una consultoría para quienes quieren <em>monetizar lo que saben.</em></h2></div>
+ <div class="fit-grid"><article><h3><b>✓</b> CREA VALOR es para ti si…</h3><ul><li>Tienes conocimientos, experiencia o habilidades que quieres monetizar.</li><li>Tienes varias ideas y necesitas definir cuál desarrollar.</li><li>Quieres identificar a quién puedes ayudar y qué necesidad resolver.</li><li>Necesitas estructurar un producto o servicio, o mejorar una oferta existente.</li><li>Estás dispuesto a participar en las decisiones y construir tu propuesta.</li></ul></article><article class="fit-no"><h3><b>×</b> No es para ti si…</h3><ul><li>Buscas que alguien implemente todo por ti dentro de esta consultoría.</li><li>Esperas resultados garantizados de ventas o ingresos.</li><li>No quieres involucrarte en las decisiones.</li><li>Buscas un curso grabado o una fórmula rápida.</li></ul></article></div>
 </section>
 
 <section class="s-ruta">
- <div class="ruta-heading"><p class="eyebrow light"><i></i> METODOLOGÍA CREA Y MONETIZA®</p><h2>Una ruta para pasar del diagnóstico <em>a decisiones concretas.</em></h2><p>No empezamos recomendando herramientas. Primero entendemos el negocio y trabajamos en el orden que tiene sentido para tu situación.</p></div>
- <div class="ruta-list">{route.map(([n,t,d])=><article><span>{n}</span><div><small>ETAPA {n}</small><h3>{t}</h3></div><p>{d}</p><b>↗</b></article>)}</div>
+ <div class="ruta-heading"><p class="eyebrow light"><i></i> METODOLOGÍA CREA Y MONETIZA®</p><h2>Cinco fases para convertir tu conocimiento <em>en una oferta de negocio.</em></h2><p>Primero reconocemos tu experiencia; después identificamos oportunidades; luego estructuramos tu propuesta y preparamos los recursos y la ruta para llevarla al mercado.</p></div>
+ <div class="ruta-list">{route.map(([n,t,d])=><article><span>{n}</span><div><small>FASE {n}</small><h3>{t}</h3></div><p>{d}</p><b>↗</b></article>)}</div>
 </section>
 
 <section class="s-pos">
- <div class="pos-copy"><p class="eyebrow"><i></i> EL RESULTADO ESTRATÉGICO</p><h2>El mayor cambio no es una herramienta. Es la claridad con la que <em>diriges tu negocio.</em></h2><p>Una oferta clara, prioridades definidas y criterios para decidir cambian la manera en que organizas tu actividad profesional.</p><p>No buscamos añadir complejidad. Buscamos que cada parte cumpla una función y responda a una dirección común.</p></div>
+ <div class="pos-copy"><p class="eyebrow"><i></i> EL RESULTADO ESTRATÉGICO</p><h2>Tu conocimiento, tu método, <em>tu independencia.</em></h2><p>Un cerebro de negocio propio que conserva tu esencia y alimenta cualquier IA. Así puedes crear, enseñar y delegar con coherencia, sin depender de una herramienta o de una persona para mantener tu identidad.</p><p>Tu información y tu metodología permanecen bajo tu control, listas para acompañar nuevos proyectos y colaboradores sin perder tu mensaje ni tu enfoque.</p></div>
  <div class="pos-art"><img src={media+'01-crea-valor.png'} alt="Símbolo CREA VALOR" loading="lazy"/><div class="pos-tag">CLARIDAD<br/>· ESTRUCTURA<br/>· DIRECCIÓN</div></div>
 </section>
 
 <section class="s-tend">
- <div class="tend-head"><p class="eyebrow"><i></i> LO QUE VAS A CONSTRUIR</p><h2>¿Qué tendrás al terminar el proceso?</h2><p>Los entregables se ajustan al diagnóstico y al alcance acordado contigo.</p></div>
+ <div class="tend-head"><p class="eyebrow"><i></i> LO QUE VAS A CONSTRUIR</p><h2>Lo que logras y pones en marcha.</h2><p>Sales con una estructura estratégica que puedes utilizar para desarrollar tu oferta, tomar decisiones y avanzar hacia el mercado.</p></div>
  <div class="tend-list">{outcomes.map(([t,d],i)=><article><span>0{i+1}</span><div><h3>{t}</h3><p>{d}</p></div><b>↗</b></article>)}</div>
 </section>
 
@@ -130,32 +130,32 @@ const outcomes = [
 
 <section class="s-val">
  <div class="val-visual"><img src={media+'01-visual-encabezado-ajedrez.png'} alt="Piezas de ajedrez en composición estratégica" loading="lazy"/><div class="val-sticker">CREA<br/><em>VALOR</em><small>PILAR 01</small></div></div>
- <div class="val-copy"><p class="eyebrow"><i></i> TU SIGUIENTE PASO</p><h2>Primero entendemos tu negocio. <em>Después definimos el trabajo adecuado.</em></h2><p>CREA VALOR forma parte de los cinco pilares de CREA Y MONETIZA. El prediagnóstico identifica qué área necesita atención prioritaria. No tienes que adivinar qué servicio contratar.</p><a class="cta" href={app}>HACER EL PREDIAGNÓSTICO <b>↗</b></a></div>
+ <div class="val-copy"><p class="eyebrow"><i></i> TU SIGUIENTE PASO</p><h2>Primero reconocemos el valor de lo que sabes. <em>Después construimos la oferta adecuada.</em></h2><p>CREA VALOR es el punto de partida para reconocer el valor de lo que sabes, estructurar una oferta y construir la estrategia para llevarla al mercado.</p><a class="cta" href={app}>HACER EL PREDIAGNÓSTICO <b>↗</b></a></div>
 </section>
 
 <section class="s-hit">
- <div class="hit-copy"><p class="eyebrow light"><i></i> PREDIAGNÓSTICO CREA Y MONETIZA</p><h2>No tienes que decidir sola qué necesita tu negocio.</h2><p>Responde el prediagnóstico y recibe una orientación inicial sobre el pilar que puede ayudarte a avanzar.</p><a class="cta cta-white" href={app}>INICIAR PREDIAGNÓSTICO <b>↗</b></a></div><div class="hit-number">01<span>/05</span></div>
+ <div class="hit-copy"><p class="eyebrow light"><i></i> PREDIAGNÓSTICO CREA Y MONETIZA</p><h2>Empieza por reconocer el valor de lo que sabes.</h2><p>Responde el prediagnóstico y descubre si CREA VALOR es el punto de partida adecuado para estructurar tu oferta y tu modelo de negocio.</p><a class="cta cta-white" href={app}>INICIAR PREDIAGNÓSTICO <b>↗</b></a></div><div class="hit-number">01<span>/05</span></div>
 </section>
 
 <section class="s-off" id="oferta">
- <div class="off-copy"><p class="eyebrow"><i></i> ALCANCE Y MODALIDAD</p><h2>Una estrategia diseñada desde <em>tu realidad.</em></h2><p>La duración, inversión y alcance se determinan después de conocer el diagnóstico y las necesidades concretas del negocio.</p><div class="off-includes"><span>✓ Consultoría estratégica 1:1</span><span>✓ Trabajo colaborativo</span><span>✓ Entregables acordados</span><span>✓ Hoja de ruta priorizada</span></div><a class="cta" href={app}>SOLICITAR MI ORIENTACIÓN <b>↗</b></a></div>
+ <div class="off-copy"><p class="eyebrow"><i></i> ALCANCE Y MODALIDAD</p><h2>Una estrategia construida desde <em>lo que sabes y quieres crear.</em></h2><p>La duración, inversión y alcance se definen después de comprender tu punto de partida, tus objetivos y el trabajo estratégico que necesitas.</p><div class="off-includes"><span>✓ Consultoría estratégica 1:1</span><span>✓ Trabajo colaborativo</span><span>✓ Entregables acordados</span><span>✓ Hoja de ruta priorizada</span></div><a class="cta" href={app}>SOLICITAR MI ORIENTACIÓN <b>↗</b></a></div>
  <div class="off-card"><small>CREA Y MONETIZA® / PILAR 01</small><h3>CREA<br/><em>VALOR</em></h3><p>Consultoría estratégica de negocio</p><div class="off-rule"></div><b>LO HACEMOS JUNTOS</b><span>Claridad · Estructura · Dirección</span></div>
 </section>
 
 <section class="s-faq">
  <div class="faq-head"><p class="eyebrow"><i></i> PREGUNTAS FRECUENTES</p><h2>Resolvamos tus dudas <em>antes de empezar.</em></h2><p>Queremos que tengas claro qué incluye este proceso y qué puedes esperar de él.</p></div>
  <div class="faq-list">
- <details><summary>¿Tengo que tener un negocio funcionando?</summary><p>Es ideal si ya tienes una práctica profesional, servicios, clientes o experiencia que quieras organizar. Si estás en una etapa inicial, el prediagnóstico nos ayuda a entender tu punto de partida.</p></details>
- <details><summary>¿Es un curso o una mentoría grupal?</summary><p>No. CREA VALOR es una consultoría estratégica colaborativa 1:1, enfocada en la realidad y las decisiones de tu negocio.</p></details>
- <details><summary>¿Patricia hace la implementación por mí?</summary><p>En CREA VALOR construimos juntos la estrategia y los materiales acordados. La ejecución queda a tu cargo. La implementación técnica completa se ofrece por separado en el Pilar 5.</p></details>
- <details><summary>¿Cuánto dura y cuánto cuesta?</summary><p>El alcance, la duración y la inversión se determinan según el diagnóstico y el trabajo que realmente necesite tu negocio.</p></details>
- <details><summary>¿Me garantiza más clientes o ventas?</summary><p>No. La consultoría trabaja la estructura, la oferta y las decisiones estratégicas; no promete ingresos, ventas, seguidores ni resultados específicos.</p></details>
+ <details><summary>¿Necesito tener un negocio funcionando?</summary><p>No. Puedes tener experiencia, conocimientos o habilidades que todavía no has convertido en un producto o servicio. Trabajamos para identificar su valor, encontrar una oportunidad y estructurar una oferta que puedas llevar al mercado.</p></details>
+ <details><summary>¿Qué pasa si tengo varias ideas, pero no sé cuál desarrollar?</summary><p>Analizamos tus conocimientos, capacidades, objetivos y las oportunidades identificadas para seleccionar una dirección estratégica y trabajar en una oferta con sentido.</p></details>
+ <details><summary>¿Tengo que crear un curso o un producto digital?</summary><p>No. Tu conocimiento puede convertirse en consultoría, servicio profesional, acompañamiento, metodología, programa o producto digital. El formato se define según tu experiencia y las necesidades del mercado.</p></details>
+ <details><summary>¿Patricia implementa todo por mí?</summary><p>Esta es una consultoría colaborativa. Trabajamos juntos en el análisis, las decisiones y la estructuración estratégica. La ejecución corresponde al cliente. La implementación técnica de la infraestructura digital se ofrece en el Pilar 5.</p></details>
+ <details><summary>¿Qué incluye el cerebro de negocio?</summary><p>Es un recurso estratégico propio que organiza tu conocimiento, metodología, mensaje y enfoque para que puedas utilizarlo como contexto en distintas herramientas de IA, enseñar tu método y delegar manteniendo la coherencia de tu negocio. Su alcance concreto se define en la propuesta.</p></details>
  <details><summary>¿Cómo sé si este es el pilar que necesito?</summary><p>Haz el prediagnóstico oficial. El resultado te orientará hacia el pilar de CREA Y MONETIZA que mejor corresponde a tu necesidad prioritaria.</p></details>
  </div>
 </section>
 
 <section class="s-fin">
- <div class="fin-content"><p class="eyebrow light"><i></i> EMPIEZA CON CLARIDAD</p><h2>Tu experiencia tiene valor.<br/><em>Es momento de darle dirección.</em></h2><p>Identifica qué necesita tu negocio antes de decidir qué hacer después.</p><a class="cta cta-white" href={app}>INICIAR PREDIAGNÓSTICO CREA Y MONETIZA <b>↗</b></a><small>Patricia Loaiza Consultora · CREA Y MONETIZA®</small></div>
+ <div class="fin-content"><p class="eyebrow light"><i></i> EMPIEZA CON CLARIDAD</p><h2>Tu conocimiento tiene valor.<br/><em>Es momento de convertirlo en una oferta.</em></h2><p>Comienza por reconocer lo que sabes y construir una estrategia para llevarlo al mercado.</p><a class="cta cta-white" href={app}>INICIAR PREDIAGNÓSTICO CREA Y MONETIZA <b>↗</b></a><small>Patricia Loaiza Consultora · CREA Y MONETIZA®</small></div>
  <img src={media+'01-visual-encabezado-ajedrez.png'} alt="" loading="lazy"/>
 </section>
 </main>
